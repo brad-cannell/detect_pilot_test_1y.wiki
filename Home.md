@@ -21,9 +21,12 @@ Welcome to the detect_pilot_test_1y wiki!
 
 * **img**. This folder contains image files.
 
-* **r**. This folder contains R scripts. Typically, R scripts are only used for writing custom functions.
+* **sas**. This folder contains SAS code files.
+
+* **python**. This folder contains Python scripts.
 
 * **sas**. This folder contains SAS code files.
+
 
 # File naming conventions
 
